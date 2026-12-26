@@ -1,0 +1,15 @@
+dados/
+oficial/
+node_modules/
+.claude/
+.DS_Store
+__pycache__/
+render/out/
+*.db
+*.db-*
+.env*
+*.pem
+*.key
+# conversa com o cliente: não vai para o repositório
+mensagem-whatsapp.md
+tools/mensagem.mjs

@@ -1,0 +1,171 @@
+{
+ "cell": [
+  360,
+  1560
+ ],
+ "cols": 13,
+ "books": [
+  {
+   "id": "corte",
+   "t": "Corte",
+   "w": 0.66,
+   "h": 2.62,
+   "cloth": "#B3231B",
+   "ink": "#F6EFE2",
+   "foil": 0,
+   "style": "big"
+  },
+  {
+   "id": "barba",
+   "t": "Barba",
+   "w": 0.6,
+   "h": 2.48,
+   "cloth": "#173F8A",
+   "ink": "#F0CB78",
+   "foil": 1,
+   "style": "big"
+  },
+  {
+   "id": "ritual",
+   "t": "O Ritual",
+   "w": 0.72,
+   "h": 2.7,
+   "cloth": "#D9971B",
+   "ink": "#15130F",
+   "foil": 0,
+   "style": "big"
+  },
+  {
+   "id": "corte-barba",
+   "t": "Corte e Barba",
+   "w": 0.8,
+   "h": 2.56,
+   "cloth": "#E9E7DE",
+   "ink": "#161616",
+   "foil": 0,
+   "style": "check"
+  },
+  {
+   "id": "miudos",
+   "t": "Miúdos",
+   "w": 0.52,
+   "h": 2.22,
+   "cloth": "#D4552A",
+   "ink": "#FFF3DC",
+   "foil": 0,
+   "style": "big"
+  },
+  {
+   "id": "livros",
+   "t": "Livros pelos Cabelos",
+   "w": 0.62,
+   "h": 2.58,
+   "cloth": "#101312",
+   "ink": "#F0CB78",
+   "foil": 1,
+   "style": "mid"
+  },
+  {
+   "id": "f1",
+   "t": "Ensaio sobre a Calvície",
+   "w": 0.44,
+   "h": 2.3,
+   "cloth": "#6B2A20",
+   "ink": "#E9CE93",
+   "foil": 0,
+   "style": "small"
+  },
+  {
+   "id": "f2",
+   "t": "Crime e Penteado",
+   "w": 0.52,
+   "h": 2.44,
+   "cloth": "#2B2622",
+   "ink": "#F0DDAE",
+   "foil": 0,
+   "style": "label",
+   "label": "#7C1D17"
+  },
+  {
+   "id": "f3",
+   "t": "Dom Quixote de la Mecha",
+   "w": 0.58,
+   "h": 2.52,
+   "cloth": "#7A4A24",
+   "ink": "#F0D59A",
+   "foil": 1,
+   "style": "bands"
+  },
+  {
+   "id": "f4",
+   "t": "Viagens na Minha Barba",
+   "w": 0.38,
+   "h": 2.16,
+   "cloth": "#4F6B57",
+   "ink": "#EFE8D6",
+   "foil": 0,
+   "style": "small"
+  },
+  {
+   "id": "f5",
+   "t": "A Metamorfose",
+   "w": 0.3,
+   "h": 2.1,
+   "cloth": "#C9BFA8",
+   "ink": "#1D1B18",
+   "foil": 0,
+   "style": "small"
+  },
+  {
+   "id": "f6",
+   "t": "Orgulho e Patilha",
+   "w": 0.42,
+   "h": 2.36,
+   "cloth": "#33475B",
+   "ink": "#2A1B12",
+   "foil": 0,
+   "style": "label",
+   "label": "#D9CCAE"
+  },
+  {
+   "id": "f7",
+   "t": "",
+   "w": 0.34,
+   "h": 2.28,
+   "cloth": "#8C7A5C",
+   "ink": "#2A2118",
+   "foil": 0,
+   "style": "rules"
+  },
+  {
+   "id": "f8",
+   "t": "",
+   "w": 0.46,
+   "h": 2.4,
+   "cloth": "#3B1F1A",
+   "ink": "#CDA45E",
+   "foil": 1,
+   "style": "bands"
+  },
+  {
+   "id": "f9",
+   "t": "",
+   "w": 0.28,
+   "h": 2.02,
+   "cloth": "#23423A",
+   "ink": "#D8C08A",
+   "foil": 1,
+   "style": "rules"
+  },
+  {
+   "id": "f10",
+   "t": "",
+   "w": 0.36,
+   "h": 2.34,
+   "cloth": "#A8937A",
+   "ink": "#3A2417",
+   "foil": 0,
+   "style": "rules"
+  }
+ ]
+}

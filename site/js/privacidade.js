@@ -1,0 +1,1 @@
+document.getElementById('apagar').onclick = e => { for (const k of ['barbairos-ultima', 'barbairos-marcacoes', 'barbairos-demo-2', 'barbairos-cartao', 'loja-quem', 'loja-vistas']) try { localStorage.removeItem(k); } catch {} delete window.__guarda; delete window.__demo; document.getElementById('apagado').textContent = e.currentTarget.dataset.ok; };

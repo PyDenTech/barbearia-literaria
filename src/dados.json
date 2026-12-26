@@ -1,0 +1,278 @@
+{
+ "_leia": "Dados da casa e primeira configuração da agenda. Depois de o site oficial estar ligado, horário, preços, equipa e regras mudam-se no painel.",
+ "_regras": "Minutos: intervalo entre horas, antecedência mínima, limite para o cliente mudar ou cancelar. preco em cêntimos (1500 = 15 €) ou null.",
+ "siteUrl": "",
+ "regras": {
+  "intervalo": 30,
+  "antecedencia": 60,
+  "diasVisiveis": 30,
+  "limiteAlterar": 180,
+  "maxPorCliente": 3,
+  "semanasRegresso": 5,
+  "mesesGuardar": 12
+ },
+ "cartao": {
+  "ativo": true,
+  "carimbos": 8,
+  "oferta": ""
+ },
+ "nome": "Barbairos",
+ "telefone": "+351969782211",
+ "telefoneVisivel": "969 782 211",
+ "whatsapp": "351969782211",
+ "email": "barbairos.barbeariatradicional@gmail.com",
+ "instagram": "https://www.instagram.com/barbairos/",
+ "facebook": "https://www.facebook.com/barbairos/",
+ "morada": {
+  "rua": "Alameda dos Moinhos 5, Loja D",
+  "cp": "2610-117",
+  "local": "Alfragide",
+  "lat": 38.7360187,
+  "lon": -9.2226333
+ },
+ "mapsUrl": "https://www.google.com/maps?cid=12536408900692111887",
+ "horario": {
+  "1": [
+   "10:00",
+   "19:00"
+  ],
+  "2": [
+   "10:00",
+   "20:00"
+  ],
+  "3": [
+   "10:00",
+   "20:00"
+  ],
+  "4": [
+   "10:00",
+   "20:00"
+  ],
+  "5": [
+   "10:00",
+   "20:00"
+  ],
+  "6": [
+   "09:00",
+   "17:00"
+  ],
+  "0": null
+ },
+ "excecoes": {
+  "2026-12-26": null,
+  "2026-12-31": [
+   "09:00",
+   "13:00"
+  ],
+  "2027-01-01": null
+ },
+ "google": {
+  "nota": "5,0",
+  "notaEn": "5.0",
+  "total": 562,
+  "fotos": 1470,
+  "mes": {
+   "pt": "dezembro de 2026",
+   "en": "December 2026"
+  },
+  "temas": [
+   [
+    "ambiente",
+    "ambience",
+    24
+   ],
+   [
+    "atenção",
+    "attention",
+    11
+   ],
+   [
+    "atendimento",
+    "service",
+    8
+   ],
+   [
+    "corte",
+    "haircut",
+    17
+   ],
+   [
+    "crianças",
+    "children",
+    5
+   ],
+   [
+    "equipa",
+    "team",
+    15
+   ],
+   [
+    "preços",
+    "prices",
+    7
+   ]
+  ]
+ },
+ "servicos": [
+  {
+   "id": "corte",
+   "cor": "#B3231B",
+   "tinta": "#FFFFFF",
+   "preco": null,
+   "pt": [
+    "Corte",
+    "Falamos primeiro, cortamos depois. Tesoura, máquina ou degradê, sem pressa."
+   ],
+   "en": [
+    "Haircut",
+    "We talk first and cut second. Scissors, clippers or a fade, no rush."
+   ],
+   "dur": 30
+  },
+  {
+   "id": "barba",
+   "cor": "#173F8A",
+   "tinta": "#FFFFFF",
+   "preco": null,
+   "pt": [
+    "Barba",
+    "Aparada e alinhada, com o contorno que o seu rosto pede."
+   ],
+   "en": [
+    "Beard",
+    "Trimmed and lined up, shaped to suit your face."
+   ],
+   "dur": 30
+  },
+  {
+   "id": "ritual",
+   "cor": "#E3A11E",
+   "tinta": "#121413",
+   "preco": null,
+   "pt": [
+    "O Ritual",
+    "Massagem, toalhas quentes e navalha. O telemóvel fica no bolso."
+   ],
+   "en": [
+    "The Ritual",
+    "Massage, hot towels and a straight razor. Your phone stays in your pocket."
+   ],
+   "dur": 45
+  },
+  {
+   "id": "corte-barba",
+   "cor": "#DAD8CD",
+   "tinta": "#121413",
+   "preco": null,
+   "pt": [
+    "Corte e Barba",
+    "Os dois volumes na mesma sessão. Sai com tudo a condizer."
+   ],
+   "en": [
+    "Haircut and Beard",
+    "Both volumes in one sitting. You leave with everything matching."
+   ],
+   "dur": 60
+  },
+  {
+   "id": "miudos",
+   "cor": "#C9481F",
+   "tinta": "#FFFFFF",
+   "preco": null,
+   "pt": [
+    "Miúdos",
+    "Temos capa de super-herói e uma máquina arcade. O corte passa num instante."
+   ],
+   "en": [
+    "Kids",
+    "We have a superhero cape and an arcade machine to make haircuts easier."
+   ],
+   "dur": 30
+  }
+ ],
+ "equipa": [
+  {
+   "nome": "Jorge",
+   "cor": "#7A4A24",
+   "tinta": "#FFFFFF",
+   "pt": "Fundador",
+   "en": "Founder",
+   "h": 100,
+   "id": "jorge"
+  },
+  {
+   "nome": "Alexandre",
+   "cor": "#173F8A",
+   "tinta": "#FFFFFF",
+   "pt": "Barbeiro",
+   "en": "Barber",
+   "h": 88,
+   "id": "alexandre"
+  },
+  {
+   "nome": "Fábio",
+   "cor": "#E3A11E",
+   "tinta": "#121413",
+   "pt": "Barbeiro",
+   "en": "Barber",
+   "h": 95,
+   "id": "fabio"
+  },
+  {
+   "nome": "Pedro",
+   "cor": "#B3231B",
+   "tinta": "#FFFFFF",
+   "pt": "Barbeiro",
+   "en": "Barber",
+   "h": 84,
+   "id": "pedro"
+  },
+  {
+   "nome": "Jefferson",
+   "cor": "#1F6B4C",
+   "tinta": "#FFFFFF",
+   "pt": "Barbeiro",
+   "en": "Barber",
+   "h": 92,
+   "id": "jefferson"
+  }
+ ],
+ "livros": [
+  {
+   "t": "A Criada",
+   "a": "Freida McFadden",
+   "cor": "#E3A11E",
+   "tinta": "#121413",
+   "arte": "porta",
+   "pt": "Já teve lista de espera",
+   "en": "Once had a waiting list"
+  },
+  {
+   "t": "O Demónio e a Senhora Prym",
+   "a": "Paulo Coelho",
+   "cor": "#B3231B",
+   "tinta": "#FFFFFF",
+   "arte": "duas",
+   "pt": "Recomendação do Jorge",
+   "en": "Jorge recommends it"
+  },
+  {
+   "t": "O Sentido do Fim",
+   "a": "Julian Barnes",
+   "cor": "#E9E7DE",
+   "tinta": "#121413",
+   "arte": "fim",
+   "pt": "Visto na nossa estante",
+   "en": "Seen on our shelf"
+  },
+  {
+   "t": "História dos Papas",
+   "a": "Juan María Laboa Gallego",
+   "cor": "#1F6B4C",
+   "tinta": "#FFFFFF",
+   "arte": "mitra",
+   "pt": "Visto na nossa estante",
+   "en": "Seen on our shelf"
+  }
+ ]
+}
