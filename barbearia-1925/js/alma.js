@@ -1,0 +1,1 @@
+{ const a = document.querySelector('#bil'), b = a.querySelector('b'); Casa.quando(x => { a.dataset.servico = x.servico; if (x.dado) a.dataset.hora = x.dado; else delete a.dataset.hora; a.hidden = !x.hora; b.textContent = x.quando.charAt(0).toUpperCase() + x.quando.slice(1); }); }

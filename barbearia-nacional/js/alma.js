@@ -1,0 +1,1 @@
+Casa.quando(() => document.querySelectorAll('[data-prox]').forEach(async e => { const p = await Casa.proxima(e.dataset.prox).catch(() => null); e.textContent = p ? (Casa.L === 'pt' ? 'Livre ' : 'Free ') + p.quando : ''; }));
